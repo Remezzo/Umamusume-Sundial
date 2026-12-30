@@ -20,7 +20,7 @@
 ![Signed updates](https://img.shields.io/badge/updates-Ed25519_signed-1f7a4d)
 ![License](https://img.shields.io/badge/license-Proprietary-c02626)
 
-**[sundial.moe](https://sundial.moe/)** · [Try the dashboard in your browser](https://sundial.moe/#try) · [Setup guide](https://sundial.moe/setup/) · [What's new](https://sundial.moe/whats-new/) · [FAQ](https://sundial.moe/faq/)
+**[sundial.moe](https://sundial.moe/)** · [Try the dashboard in your browser](https://sundial.moe/#try) · [Setup guide](https://sundial.moe/setup/) · [What's new](https://sundial.moe/whats-new/) · [Changelog](CHANGELOG.md) · [FAQ](https://sundial.moe/faq/)
 
 <img src="screenshots/accounts.webp" alt="Sundial's Accounts page: one card per account with its career, dailies and next step" width="100%" />
 
